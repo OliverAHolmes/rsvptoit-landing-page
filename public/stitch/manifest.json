@@ -1,0 +1,16 @@
+{
+  "projectId": "1567864155959253375",
+  "projectTitle": "Auth & Magic Link",
+  "instructions": "Fetch HTML + screenshot via curl -L using htmlUrl and pngUrl (see scripts/download-stitch.mjs or make download-stitch).",
+  "screens": [
+    {
+      "order": 1,
+      "slug": "marketing",
+      "title": "RSVPTO.IT - Marketing Landing Page",
+      "screenId": "950cc3e95ee94b0ba41410a75516a455",
+      "screenName": "projects/1567864155959253375/screens/950cc3e95ee94b0ba41410a75516a455",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzExOGRkMzM5ZGMzZTQzNDNiODZiMmU3OWNjYzU0Y2QxEgsSBxCLs4TWwQIYAZIBIwoKcHJvamVjdF9pZBIVQhMxNTY3ODY0MTU1OTU5MjUzMzc1&filename=&opi=89354086",
+      "pngUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujVkJ5C0qQRjaWaCi1wyc_t2SY8bqfOG0hSpE1oIg1KqStj_9HJchYC9Hcpr5IHh14x_SzmlTMBH9VPDCqLG7WrA7recllWKIZE2cVFK5hErv0g--ynd6sOsB26te0nSc42yhjOrtlkFf5VXDGVd1ad_htU5fn8nGTnMNcw0QWq-F_lm93FrzYw6yyoIVwPfGCd8TW_kMQ_JW2Hu5FpP62c7ND4PpzzgcL2fcBYM2697YLv59s64xPGWA0"
+    }
+  ]
+}

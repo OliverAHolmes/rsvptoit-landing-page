@@ -1,0 +1,11 @@
+/** Image URLs from Stitch marketing screen HTML (`public/stitch/marketing.html`). */
+export const marketingImages = {
+  hero:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuBarK5tTQOJnPLcVB_KkDdHHRSWt35IVvLNnIk0xOyrH5mMra8JQKm02qRhajb0N3oPE1LYUaY2hmBof2TJMyXgynLLMH5QYccP4Ro8HDJri7THYH-CyaBczoIh29wCY682-2uDSv2oTCJIX6E8w3pI0dV_XXMmdODoekBJBLZUYpHINLN3GncirvWvf_bqwMv7H9bUUh8Cvp7W4lhv7jBv7L-Hfq4hB5Nf4pG95TvjifHIdX39QAj0ua0BgOcoUppbEbgtF26Olyk',
+  bentoPhone:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuAbOrOQZz6y6-zNOkuXKtvmJWOSedlItCew5m-lon5DKwW62sCMLHmSmGgsjxLFEQ2tnty_g_E31FkWfDvP8adieRxknexqKyfEaBRy_tmK4L4wbFtOQ9OyumbXv-H8vRfzM9CHKM5DQdAuWOaHgQQ2f70a_IBhDUG4Txu6_CbboiDfBzTv0I4VTo3b5C9Glbv_QBmahwcML-42qzwZVQf_rDtKK5mbX0Z-buT4zrG-wWofFcH61RrPCLAQeqdsw1Z6TiilfX6mnt8',
+  bentoAnalytics:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuDsOsxuvtdgspJMM7tjwsttGxN3P2hZ1yiBR8NeZ4KsD1k0Ed-2xSTU1eGAqidZE4KxmMTvk2SftEEuthcsvju-43Sv5iu3QrrXhadwxLltZoFNlydfMZsgGdKPmW1Oa9kCPAM4QXkYVWab3sW5rdVDwNrO_S6Rt5F3F8NWbudHNGAyRlXJ-7GOFWM6W2FSn9mpoYb9-AEL0_YI7Ua-RkL9ULQYzOtwZhFoawhWSt-ZjmEfIlDbl8TpEa6CEFKRgbSv4QGfnuiR7Lg',
+  testimonial:
+    'https://lh3.googleusercontent.com/aida-public/AB6AXuBFeRWd7b0QcsY3qTtxHyl5YA1Fr_wysWox-uwKe7o2cZHulqVhAP0aVZ9Ufs8UHnhhdiP3Kvbmy7_Np_6ixfURAwIQGutB7NpJ2KkSXysv8YLXkey4z2TnDNrkQfLnUQW8MQKB7yA4SWGv40ixNgCGs811Aet-Kxhr-8DrHXINKy_wrd0WFYItE1Ud2-ihNtd0Rfe3w-D4WfPsjp_ypogTs4t-CRidcJJxZKn3l0Zs6qWFDqV5Rr7mmXL8T9CHFYtioGs4mKKZ2x0',
+} as const

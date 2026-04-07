@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RSVPTO.IT | Premium Event Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#e6e2dd",
+              "on-secondary-fixed": "#341105",
+              "inverse-primary": "#b0cdbb",
+              "error": "#ba1a1a",
+              "tertiary-container": "#5a3939",
+              "surface": "#fdf9f4",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#ebe8e3",
+              "background": "#fdf9f4",
+              "tertiary-fixed": "#ffdad9",
+              "on-tertiary-fixed": "#2e1414",
+              "surface-container-low": "#f7f3ee",
+              "secondary-fixed": "#ffdbcf",
+              "on-background": "#1c1c19",
+              "on-secondary-fixed-variant": "#683b2b",
+              "on-primary-fixed": "#062014",
+              "surface-dim": "#ddd9d5",
+              "on-secondary": "#ffffff",
+              "secondary": "#845240",
+              "on-tertiary-container": "#d0a3a3",
+              "secondary-fixed-dim": "#f9b7a1",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#ccead6",
+              "surface-container-highest": "#e6e2dd",
+              "outline": "#727973",
+              "inverse-surface": "#31302d",
+              "surface-container": "#f1ede8",
+              "outline-variant": "#c2c8c2",
+              "on-tertiary-fixed-variant": "#603e3e",
+              "on-error": "#ffffff",
+              "primary": "#173124",
+              "on-secondary-container": "#7a4a39",
+              "primary-container": "#2d4739",
+              "primary-fixed-dim": "#b0cdbb",
+              "on-primary-fixed-variant": "#324c3e",
+              "surface-bright": "#fdf9f4",
+              "tertiary": "#412424",
+              "tertiary-fixed-dim": "#eabbba",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f4f0eb",
+              "on-primary": "#ffffff",
+              "on-surface-variant": "#424844",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#98b5a3",
+              "on-surface": "#1c1c19",
+              "secondary-container": "#ffbda7",
+              "surface-tint": "#496455"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .font-headline { font-family: 'Newsreader', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fdf9f4]/80 backdrop-blur-md shadow-[0_4px_24px_rgba(28,28,25,0.04)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-black tracking-tight text-[#173124] font-['Newsreader']">RSVPTO.IT</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-['Newsreader'] text-lg italic text-[#1c1c19]/70 hover:text-[#845240] transition-colors duration-300" href="#">Features</a>
+<a class="font-['Newsreader'] text-lg italic text-[#1c1c19]/70 hover:text-[#845240] transition-colors duration-300" href="#">Pricing</a>
+<a class="font-['Newsreader'] text-lg italic text-[#1c1c19]/70 hover:text-[#845240] transition-colors duration-300" href="#">Showcase</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="text-[#173124] font-medium px-4 py-2 hover:opacity-80 transition-all">Sign In</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-xl font-medium shadow-sm hover:scale-[0.98] transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="pt-32 pb-20 md:pt-48 md:pb-32 px-8 overflow-hidden">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8 relative z-10">
+<span class="font-label text-sm font-bold tracking-[0.2em] text-secondary uppercase">Refined Hospitality</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-primary leading-tight">
+                    RSVP-First. Fast. Fluid. For Your Most Important Moments.
+                </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-lg leading-relaxed">
+                    The premium event management SaaS for the modern host. Create, track, and manage your guest experience with unparalleled elegance.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl hover:scale-[1.02] transition-all">
+                        Get Started Free
+                    </button>
+<button class="bg-surface-container-high text-on-surface px-8 py-4 rounded-xl font-bold text-lg hover:bg-surface-container-highest transition-all">
+                        Watch Demo
+                    </button>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary-container/5 rounded-[2rem] -rotate-2 group-hover:rotate-0 transition-transform duration-700"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-[500px] object-cover transition-transform duration-700 hover:scale-105" data-alt="Elegant garden party table setting with crystal glasses, white linen, and green foliage under soft golden hour sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBarK5tTQOJnPLcVB_KkDdHHRSWt35IVvLNnIk0xOyrH5mMra8JQKm02qRhajb0N3oPE1LYUaY2hmBof2TJMyXgynLLMH5QYccP4Ro8HDJri7THYH-CyaBczoIh29wCY682-2uDSv2oTCJIX6E8w3pI0dV_XXMmdODoekBJBLZUYpHINLN3GncirvWvf_bqwMv7H9bUUh8Cvp7W4lhv7jBv7L-Hfq4hB5Nf4pG95TvjifHIdX39QAj0ua0BgOcoUppbEbgtF26Olyk"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-2xl shadow-xl max-w-xs border border-outline-variant/20">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<span class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant">Live Update</span>
+</div>
+<p class="font-headline italic text-xl text-primary">"14 new confirmations for your Gala Dinner in the last hour."</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Value Props (Bento Grid) -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16 text-center max-w-2xl mx-auto">
+<h2 class="font-headline text-4xl font-bold text-primary mb-4 italic">Crafted for Excellence</h2>
+<p class="font-body text-on-surface-variant text-lg">Every feature is designed to elevate the hosting experience from a chore to a delight.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-8 bg-surface-container-lowest p-10 rounded-[2rem] flex flex-col justify-between shadow-sm">
+<div class="max-w-md">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">smartphone</span>
+<h3 class="font-headline text-3xl font-bold text-primary mb-4">Mobile-first speed</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Respond on the go. Guests can RSVP in two taps without ever downloading an app or creating an account.</p>
+</div>
+<div class="mt-12 h-48 bg-surface-container rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover opacity-80" data-alt="Close up of a premium smartphone displaying a minimalist user interface with elegant typography and clean buttons" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbOrOQZz6y6-zNOkuXKtvmJWOSedlItCew5m-lon5DKwW62sCMLHmSmGgsjxLFEQ2tnty_g_E31FkWfDvP8adieRxknexqKyfEaBRy_tmK4L4wbFtOQ9OyumbXv-H8vRfzM9CHKM5DQdAuWOaHgQQ2f70a_IBhDUG4Txu6_CbboiDfBzTv0I4VTo3b5C9Glbv_QBmahwcML-42qzwZVQf_rDtKK5mbX0Z-buT4zrG-wWofFcH61RrPCLAQeqdsw1Z6TiilfX6mnt8"/>
+</div>
+</div>
+<div class="md:col-span-4 bg-primary p-10 rounded-[2rem] text-on-primary flex flex-col justify-center">
+<span class="material-symbols-outlined text-primary-fixed-dim text-4xl mb-6">brush</span>
+<h3 class="font-headline text-3xl font-bold mb-4">Custom branding</h3>
+<p class="font-body text-on-primary-container leading-relaxed">Your event, your identity. Match your digital invitations to your physical theme with surgical precision.</p>
+</div>
+<div class="md:col-span-4 bg-surface-container-highest p-10 rounded-[2rem] flex flex-col justify-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">shield_person</span>
+<h3 class="font-headline text-3xl font-bold text-primary mb-4">Guest-only privacy</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Encrypted guest lists and private access codes ensure your high-profile moments stay intimate.</p>
+</div>
+<div class="md:col-span-8 bg-surface-container-lowest p-10 rounded-[2rem] flex flex-col md:flex-row items-center gap-10 shadow-sm">
+<div class="flex-1">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">analytics</span>
+<h3 class="font-headline text-3xl font-bold text-primary mb-4">Easy reporting</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">Export dietary requirements, guest counts, and check-in status with a single click. Seamlessly hand off to catering.</p>
+</div>
+<div class="w-full md:w-1/2 h-full rounded-xl bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="Clean data visualization dashboard showing elegant minimalist charts and event metrics on a white screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsOsxuvtdgspJMM7tjwsttGxN3P2hZ1yiBR8NeZ4KsD1k0Ed-2xSTU1eGAqidZE4KxmMTvk2SftEEuthcsvju-43Sv5iu3QrrXhadwxLltZoFNlydfMZsgGdKPmW1Oa9kCPAM4QXkYVWab3sW5rdVDwNrO_S6Rt5F3F8NWbudHNGAyRlXJ-7GOFWM6W2FSn9mpoYb9-AEL0_YI7Ua-RkL9ULQYzOtwZhFoawhWSt-ZjmEfIlDbl8TpEa6CEFKRgbSv4QGfnuiR7Lg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How it Works -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-20">
+<div class="max-w-xl">
+<h2 class="font-headline text-5xl font-bold text-primary italic mb-6">Simplicity by Design</h2>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed">We stripped away the noise. No complex dashboards, just a clear path to a successful event.</p>
+</div>
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-xl font-bold hover:opacity-90 transition-all flex items-center gap-2">
+                    Create Your First Event <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
+<!-- Step 1 -->
+<div class="space-y-6">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-on-primary font-headline italic font-bold text-xl">1</div>
+<h4 class="font-headline text-2xl font-bold text-primary">Create event</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">Enter your details and choose your visual palette in under 60 seconds.</p>
+</div>
+<!-- Step 2 -->
+<div class="space-y-6">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-on-primary font-headline italic font-bold text-xl">2</div>
+<h4 class="font-headline text-2xl font-bold text-primary">Share link</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">Send your personalized RSVP link via text, email, or physical QR cards.</p>
+</div>
+<!-- Step 3 -->
+<div class="space-y-6">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-on-primary font-headline italic font-bold text-xl">3</div>
+<h4 class="font-headline text-2xl font-bold text-primary">Track responses</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">Watch your guest list populate in real-time with automatic notifications.</p>
+</div>
+<!-- Step 4 -->
+<div class="space-y-6">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-on-primary font-headline italic font-bold text-xl">4</div>
+<h4 class="font-headline text-2xl font-bold text-primary">Send reminders</h4>
+<p class="font-body text-on-surface-variant leading-relaxed">Keep your event top-of-mind with elegant automated reminder sequences.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 px-8 bg-surface-container">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="aspect-square rounded-[3rem] overflow-hidden rotate-3 shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="A professional woman smiling warmly in a bright modern office with natural lighting and soft architectural lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFeRWd7b0QcsY3qTtxHyl5YA1Fr_wysWox-uwKe7o2cZHulqVhAP0aVZ9Ufs8UHnhhdiP3Kvbmy7_Np_6ixfURAwIQGutB7NpJ2KkSXysv8YLXkey4z2TnDNrkQfLnUQW8MQKB7yA4SWGv40ixNgCGs811Aet-Kxhr-8DrHXINKy_wrd0WFYItE1Ud2-ihNtd0Rfe3w-D4WfPsjp_ypogTs4t-CRidcJJxZKn3l0Zs6qWFDqV5Rr7mmXL8T9CHFYtioGs4mKKZ2x0"/>
+</div>
+<div class="absolute -bottom-10 -right-10 bg-secondary text-on-secondary p-12 rounded-[2.5rem] shadow-2xl -rotate-6 hidden lg:block">
+<span class="material-symbols-outlined text-5xl opacity-40">format_quote</span>
+</div>
+</div>
+<div class="space-y-10">
+<span class="font-label text-sm font-bold tracking-[0.2em] text-secondary uppercase">The Host Community</span>
+<blockquote class="font-headline text-4xl italic leading-tight text-primary">
+                    "RSVPTO.IT transformed how we manage our charity galas. It's the first tool that feels as premium as the events we're hosting. The interface is breathtakingly simple."
+                </blockquote>
+<div>
+<p class="font-body font-bold text-xl text-primary">Elena Rodriguez</p>
+<p class="font-label text-sm uppercase tracking-widest text-on-surface-variant">Lead Planner, Aurora Foundations</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Teaser -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline text-5xl font-bold text-primary mb-4 italic">Tailored Access</h2>
+<p class="font-body text-on-surface-variant text-lg">Choose the level of service that suits your celebration.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Free -->
+<div class="bg-surface-container-low p-12 rounded-[2rem] border border-outline-variant/10 hover:shadow-xl transition-all duration-500 flex flex-col justify-between">
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-2">Free</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline text-4xl font-bold text-primary">$0</span>
+<span class="font-body text-on-surface-variant">/event</span>
+</div>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check</span> Up to 25 guests</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check</span> Standard branding</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check</span> Real-time notifications</li>
+</ul>
+</div>
+<button class="w-full py-4 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all">Start Free</button>
+</div>
+<!-- Plus -->
+<div class="bg-primary p-12 rounded-[2rem] text-on-primary shadow-2xl scale-105 flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-secondary px-6 py-2 rounded-bl-2xl font-label text-[10px] font-black uppercase tracking-widest">Most Popular</div>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-2">Plus</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline text-4xl font-bold">$29</span>
+<span class="font-body text-on-primary-container">/event</span>
+</div>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm">check</span> Up to 150 guests</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm">check</span> Custom Color Themes</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm">check</span> SMS Reminders</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary-fixed-dim text-sm">check</span> CSV Exports</li>
+</ul>
+</div>
+<button class="w-full py-4 rounded-xl bg-on-primary text-primary font-bold hover:bg-primary-fixed transition-all">Select Plus</button>
+</div>
+<!-- Pro -->
+<div class="bg-surface-container-low p-12 rounded-[2rem] border border-outline-variant/10 hover:shadow-xl transition-all duration-500 flex flex-col justify-between">
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-2">Pro</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-headline text-4xl font-bold text-primary">$99</span>
+<span class="font-body text-on-surface-variant">/event</span>
+</div>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check</span> Unlimited guests</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check</span> Fully White-labeled</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check</span> Multi-user access</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check</span> Priority Concierge Support</li>
+</ul>
+</div>
+<button class="w-full py-4 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-on-primary transition-all">Select Pro</button>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline text-4xl font-bold text-primary mb-12 text-center italic">Curious Minds</h2>
+<div class="space-y-6">
+<details class="group bg-surface-container-lowest p-6 rounded-2xl shadow-sm cursor-pointer" open="">
+<summary class="flex justify-between items-center font-headline text-xl font-bold text-primary list-none">
+                        Is my guest list private?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body text-on-surface-variant mt-4 leading-relaxed">Absolutely. We never sell guest data or use it for marketing. Your guest list is strictly for your event management and is encrypted at rest.</p>
+</details>
+<details class="group bg-surface-container-lowest p-6 rounded-2xl shadow-sm cursor-pointer">
+<summary class="flex justify-between items-center font-headline text-xl font-bold text-primary list-none">
+                        Can I use a custom domain?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body text-on-surface-variant mt-4 leading-relaxed">Yes, Pro accounts can host their RSVP pages on their own subdomains (e.g., rsvp.yourwedding.com) for a completely seamless brand experience.</p>
+</details>
+<details class="group bg-surface-container-lowest p-6 rounded-2xl shadow-sm cursor-pointer">
+<summary class="flex justify-between items-center font-headline text-xl font-bold text-primary list-none">
+                        Are there guest limits?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body text-on-surface-variant mt-4 leading-relaxed">Our tiers are designed for different event sizes: Free (25), Plus (150), and Pro (Unlimited). You can always upgrade if your guest list grows.</p>
+</details>
+<details class="group bg-surface-container-lowest p-6 rounded-2xl shadow-sm cursor-pointer">
+<summary class="flex justify-between items-center font-headline text-xl font-bold text-primary list-none">
+                        Do guests need an account?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<p class="font-body text-on-surface-variant mt-4 leading-relaxed">Never. We believe in friction-free hospitality. Your guests simply click their unique link and respond instantly.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-20 px-8 bg-[#fdf9f4] border-t border-[#f1ede8]">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-20">
+<div class="col-span-2 md:col-span-1">
+<div class="text-2xl font-bold font-['Newsreader'] text-[#173124] mb-6">RSVPTO.IT</div>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed max-w-[200px]">
+                        Redefining the digital invitation for the discerning host.
+                    </p>
+</div>
+<div>
+<h4 class="font-['Manrope'] text-xs tracking-wider uppercase font-bold text-secondary mb-6">Product</h4>
+<ul class="space-y-4">
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">Features</a></li>
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">Showcase</a></li>
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">Pricing</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-['Manrope'] text-xs tracking-wider uppercase font-bold text-secondary mb-6">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">About</a></li>
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">Blog</a></li>
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-['Manrope'] text-xs tracking-wider uppercase font-bold text-secondary mb-6">Social</h4>
+<ul class="space-y-4">
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">Twitter</a></li>
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">LinkedIn</a></li>
+<li><a class="text-[#1c1c19]/50 hover:text-[#173124] font-body text-sm underline decoration-transparent hover:decoration-current transition-all" href="#">Instagram</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-outline-variant/20 gap-6">
+<p class="font-['Manrope'] text-xs tracking-wider uppercase text-[#1c1c19]/50">© 2024 RSVPTO.IT. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="font-['Manrope'] text-xs tracking-wider uppercase text-[#1c1c19]/50 hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-xs tracking-wider uppercase text-[#1c1c19]/50 hover:text-primary transition-all" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
